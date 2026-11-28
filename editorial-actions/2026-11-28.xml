@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude" id="Editor Action 2026-11-28">
+  <meta>
+    <effective>2026-11-28</effective>
+    <history>
+      <adopted>2026-11-28</adopted>
+    </history>
+  </meta>
+  <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="04|01|02|.01">
+    <section>
+      <prefix>Regulation</prefix>
+      <num>.01</num>
+      <heading>Who May File.</heading>
+      <text>Any interested person may file a petition with the Secretary to adopt a new regulation under the laws administered by the Department of General Services or the amendment or repeal of any existing regulation issued under those laws. ADDED HERE!</text>
+    </section>
+  </codify:replace-or-insert>
+</document>
